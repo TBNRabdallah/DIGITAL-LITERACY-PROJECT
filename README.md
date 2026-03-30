@@ -1,9 +1,13 @@
 # 📘 Digital Literacy Project
 
 **Name:** Abdallah Nadeem
+
 **Registration Number:** 25BCE10464
+
 **Branch:** B.TECH CSE
+
 **Year:** 1st Year B.Tech
+
 **Course Code:** CSE0001 – Digital Literacy
 
 ---
@@ -65,14 +69,23 @@ As a Digital Ambassador, this project aims to help students understand how to us
 ## 📂 Repository Structure
 
 digital-literacy-project/
+
 │
+
 ├── README.md
+
 ├── report/
+
 │   └── Project_Report.docx / .pdf
+
 ├── task-1-presentation/
+
 ├── task-2-portfolio/
+
 ├── task-3-platforms/
+
 ├── task-4-email-etiquette/
+
 ├── task-5-cybercrime/
 
 ---
